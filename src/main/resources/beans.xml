@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="order1" class="com.java.spring.bean.Order">
+        <constructor-arg index="0" type="int" value="1" />
+        <constructor-arg index="1" type="int" value="25000" />
+        <constructor-arg index="2" type="int" value="200" />
+        <constructor-arg index="3" type="java.lang.String" value="Surya" />
+        <constructor-arg index="4" type="com.java.spring.bean.Product" ref="product1" />
+    </bean>
+
+    <bean id="order2" class="com.java.spring.bean.Order">
+        <constructor-arg index="0" type="com.java.spring.bean.Product" ref="product1" />
+    </bean>
+
+    <bean id="product1" class="com.java.spring.bean.Product">
+        <constructor-arg index="0" type="int" value="101" />
+        <constructor-arg index="1" type="java.lang.String" value="laptop" />
+        <constructor-arg index="2" type="int" value="15000" />
+    </bean>
+
+
+</beans>
